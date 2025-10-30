@@ -1,0 +1,45 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.spacer { flex: 1; }
+
+.scheduler-table {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.resource-col {
+  width: 150px;
+  position: sticky;
+  left: 0;
+  background: white;
+  z-index: 2;
+}
+
+.day-col { border-left: 1px solid #eee; }
+
+.cell {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  height: 48px;
+  position: relative;
+  align-items: center;
+}
+
+.ev {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0,0,0,.2);
+  cursor: grab;
+  user-select: none;
+}
+.ev:active { cursor: grabbing; }

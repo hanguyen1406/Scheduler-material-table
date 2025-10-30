@@ -1,12 +1,15 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { SchedulerTableComponent } from './scheduler-table/scheduler-table';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  standalone: true,
+  imports: [SchedulerTableComponent],
+  template: `
+    <div style="padding:16px">
+      <h2>Angular Scheduler Demo</h2>
+      <app-scheduler-table></app-scheduler-table>
+    </div>
+  `
 })
-export class App {
-  protected readonly title = signal('Scheduler-material-table');
-}
+export class App {}
